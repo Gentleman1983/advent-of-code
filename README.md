@@ -11,7 +11,7 @@ project can be found at
 
 | Year    | Language(s)                                                                                    | Total Stars | Link to repository                                              |
 |---------|------------------------------------------------------------------------------------------------|------------:|-----------------------------------------------------------------|
-| 2026    | Kotlin ![Kotlin](img/kotlin.png)                                                               | 18 / 50? ⭐ | [aoc2026](https://github.com/Gentleman1983/advent-of-code-2026) |
+| 2026    | Kotlin ![Kotlin](img/kotlin.png)                                                               | 20 / 50? ⭐ | [aoc2026](https://github.com/Gentleman1983/advent-of-code-2026) |
 | 2025    | Kotlin ![Kotlin](img/kotlin.png)                                                               |  24 / 24 ⭐ | [aoc2025](https://github.com/Gentleman1983/advent-of-code-2025) |
 | 2024    | Kotlin ![Kotlin](img/kotlin.png)                                                               |  50 / 50 ⭐ | [aoc2024](https://github.com/Gentleman1983/advent-of-code-2024) |
 | 2023    | Java ![Java](img/java.png), Kotlin ![Kotlin](img/kotlin.png)                                   |  50 / 50 ⭐ | [aoc2023](https://github.com/Gentleman1983/advent-of-code-2023) |
@@ -24,4 +24,4 @@ project can be found at
 | 2017    | Java ![Java](img/java.png), Kotlin ![Kotlin](img/kotlin.png), Scala ![Scala](img/scala.png)    |  50 / 50 ⭐ | [aoc2017](https://github.com/Gentleman1983/advent-of-code-2017) |
 | 2016    | Java ![Java](img/java.png), Kotlin ![Kotlin](img/kotlin.png), Groovy ![Groovy](img/groovy.png) |  50 / 50 ⭐ | [aoc2016](https://github.com/Gentleman1983/advent-of-code-2016) |
 | 2015    | Java ![Java](img/java.png), Kotlin ![Kotlin](img/kotlin.png), Python ![Python](img/python.png) |  50 / 50 ⭐ | [aoc2015](https://github.com/Gentleman1983/advent-of-code-2015) |
-| **SUM** |                                                                                                |  **544 ⭐** |                                                                 |
+| **SUM** |                                                                                                |  **546 ⭐** |                                                                 |
